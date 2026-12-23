@@ -51,7 +51,15 @@ Turning data into actionable insights for better business decisions.
 * Generated visual reports to support enrollment strategies
 
 ---
+### 🔗 BG Sales Analysis
 
+**Tools:** Power BI
+
+* Cleaned and transformed datasets
+* Delivered a unified dashboard for key performance metrics
+* Uncovered insights into sales performance across stores, fashion chains, and geographical locations.
+* 
+---
 ### 🔗 Airbnb Listing Analysis
 
 **Tools:** Tableau
