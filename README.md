@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <h1 align="center" style="color:#2E86C1;">Hi 👋, I'm Chidiebere Okere</h1>
-<h3 align="center" style="color:#28B463;">Data Analyst | SQL | Power BI| Tableau | Excel| R | Systems Analyst</h3>
+<h3 align="center" style="color:#28B463;">Data Analyst | SQL | Power BI| Tableau | Excel| Systems Analyst</h3>
 
 <p align="center">
 Turning data into actionable insights for better business decisions.
@@ -12,7 +12,7 @@ Turning data into actionable insights for better business decisions.
 ## 👨‍💻 About Me
 
 * 📊 Passionate **Data Analyst focused on business insights**
-* 📈 Skilled in **SQL, Power BI, Tableau, Excel and R**
+* 📈 Skilled in **SQL, Power BI, Tableau, and Excel**
 * 🧹 Experienced in **data cleaning, transformation, and analysis**
 * 📉 I enjoy transforming **raw data into meaningful dashboards**
 * 🌎 Based in **Manitoba Canada**
@@ -42,21 +42,20 @@ Turning data into actionable insights for better business decisions.
 
 ---
 
-### 🎓 NBCC Student Retention Analysis
+###  Nestle Product Sales Analysis
 
-**Tools:** R Programming
+**Tools:** Excel
 
-* Performed statistical analysis on student retention rates
-* Identified factors affecting retention
-* Generated visual reports to support enrollment strategies
-
+* Cleaned and transformed datasets.
+* Delivered a unified dashboard for key performance metrics.
+* Uncovered sales trend analysis, product performance evaluation, geographical revenue analysis, and sales channel comparison to identify business opportunities and support data-driven decision-making.
 ---
 ### 🔗 BG Sales Analysis
 
 **Tools:** Power BI
 
-* Cleaned and transformed datasets
-* Delivered a unified dashboard for key performance metrics
+* Cleaned and transformed datasets.
+* Delivered a unified dashboard for key performance metrics.
 * Uncovered insights into sales performance across stores, fashion chains, and geographical locations.
 
 ---
@@ -64,8 +63,8 @@ Turning data into actionable insights for better business decisions.
 
 **Tools:** Tableau
 
-* Cleaned and transformed datasets
-* Delivered a unified dashboard for key performance metrics
+* Cleaned and transformed datasets.
+* Delivered a unified dashboard for key performance metrics.
 * Uncovered insights into property prices, availability, location performance, and customer booking trends.
 
 ---
